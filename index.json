@@ -45,6 +45,21 @@
       "hash": "sha256:a8a6f844c6313d00fdba67154d1573222df1b27edbda6db2200ccfd5676bf227"
     },
     {
+      "id": "咪兔.aiphone",
+      "kind": "theme",
+      "name": "咪兔",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [
+        "full"
+      ],
+      "packVersion": "1.0.0",
+      "url": "./packs/%E5%92%AA%E5%85%94.aiphone.json",
+      "size": 9237441,
+      "hash": "sha256:f0a1baac47b84783383f42b6117525e7c8901d8f9ed50e256b853b322d08292c"
+    },
+    {
       "id": "夏予哲.aiphone",
       "kind": "character",
       "name": "夏予哲",
