@@ -74,6 +74,18 @@
       "url": "./packs/%E6%88%91%E7%9A%84%E4%B8%BB%E9%A2%982.aiphone.json",
       "size": 651535,
       "hash": "sha256:8b9a86048b17981d19d7542ac0651028886f6e56efc5ba77d7ddb2dd89024114"
+    },
+    {
+      "id": "状态_·_现代.aiphone",
+      "kind": "regex",
+      "name": "状态 · 现代",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "packVersion": "1.0.0",
+      "url": "./packs/%E7%8A%B6%E6%80%81_%C2%B7_%E7%8E%B0%E4%BB%A3.aiphone.json",
+      "size": 8676,
+      "hash": "sha256:0fddf77e5e0619fcc69bb3e9ba51143ce16019a85f76547b4e79bc02699673f0"
     }
   ]
 }
