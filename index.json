@@ -76,6 +76,18 @@
       "hash": "sha256:8b9a86048b17981d19d7542ac0651028886f6e56efc5ba77d7ddb2dd89024114"
     },
     {
+      "id": "我的头像框.aiphone",
+      "kind": "chat-theme",
+      "name": "我的头像框",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "packVersion": "1.0.0",
+      "url": "./packs/%E6%88%91%E7%9A%84%E5%A4%B4%E5%83%8F%E6%A1%86.aiphone.json",
+      "size": 2813,
+      "hash": "sha256:c4272a882335017a0bbe1b5ca23f0427a91f47769be5da07d2bfb3488eb0de85"
+    },
+    {
       "id": "状态_·_现代.aiphone",
       "kind": "regex",
       "name": "状态 · 现代",
