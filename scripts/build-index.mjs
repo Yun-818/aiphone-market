@@ -10,9 +10,27 @@ import { join } from 'node:path';
 const PACK_DIR = 'packs';
 const OUT_FILE = 'index.json';
 const KINDS = new Set([
-  'theme', 'chat-theme', 'story-theme',
+  'theme', 'icon-pack', 'widget', 'global-style',
+  'chat-theme', 'story-theme',
   'character', 'lorebook', 'preset', 'regex'
 ]);
+
+const FACETS = new Set(['full', 'bubble', 'avatar', 'shell', 'list']);
+
+/** 老包没写 meta.facets：线上美化从 payload.part 推，其它留空 */
+function facetsOf(pack, meta) {
+  const raw = Array.isArray(meta.facets) ? meta.facets : null;
+  if (raw) return raw.filter((item) => FACETS.has(item));
+  if (pack.kind !== 'chat-theme') return [];
+  const part = String((pack.payload && pack.payload.part) || '');
+  if (!part || part === 'pack') return ['full'];
+  return FACETS.has(part) ? [part] : [];
+}
+
+/** 单个包有问题只跳过它，不能让整次构建失败（否则一个坏文件会拦住所有上架） */
+function warn(message) {
+  console.error('[build-index] ' + message);
+}
 
 function fail(message) {
   console.error('[build-index] ' + message);
@@ -39,13 +57,13 @@ async function main() {
     try {
       pack = JSON.parse(text);
     } catch (err) {
-      fail(name + ' 不是合法 JSON，已跳过');
+      warn(name + ' 不是合法 JSON，已跳过');
       continue;
     }
 
     const meta = pack && pack.meta;
     if (!meta || !meta.name || !KINDS.has(pack.kind)) {
-      fail(name + ' 缺少 meta.name 或 kind 不合法，已跳过');
+      warn(name + ' 缺少 meta.name 或 kind 不合法（kind=' + (pack && pack.kind) + '），已跳过');
       continue;
     }
 
@@ -56,6 +74,7 @@ async function main() {
       author: meta.author || '',
       desc: meta.desc || '',
       tags: Array.isArray(meta.tags) ? meta.tags : [],
+      facets: facetsOf(pack, meta),
       packVersion: meta.packVersion || '1.0.0',
       url: './' + PACK_DIR + '/' + encodeURI(name),
       size: Buffer.byteLength(text, 'utf8'),
