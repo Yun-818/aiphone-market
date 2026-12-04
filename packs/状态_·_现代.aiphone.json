@@ -1,0 +1,47 @@
+{
+  "format": "aiphone-pack",
+  "version": 2,
+  "kind": "regex",
+  "meta": {
+    "name": "状态 · 现代",
+    "author": "",
+    "desc": "",
+    "tags": [],
+    "cover": "",
+    "facets": [],
+    "packVersion": "1.0.0",
+    "minApp": 1,
+    "createdAt": 1796393235916
+  },
+  "payload": {
+    "rules": [
+      {
+        "id": "builtin-status-fields",
+        "name": "状态 · 现代",
+        "enabled": true,
+        "visible": true,
+        "scopeInput": false,
+        "scopeReply": true,
+        "sceneDisplay": true,
+        "scenePrompt": false,
+        "sceneMemory": false,
+        "mode": "capture",
+        "captureType": "tag",
+        "pattern": "<status>\\s*(?:(?:【|\\*{0,2})(?:名字|角色|姓名)(?:】|\\*{0,2})\\s*[|｜:：]?\\s*([^\\r\\n]*?))?\\s*(?:(?:【|\\*{0,2})(?:衣着)(?:】|\\*{0,2})\\s*[|｜:：]?\\s*([^\\r\\n]*?))?\\s*(?:(?:【|\\*{0,2})(?:动作)(?:】|\\*{0,2})\\s*[|｜:：]?\\s*([^\\r\\n]*?))?\\s*(?:(?:【|\\*{0,2})(?:OS|内心OS|心声)(?:】|\\*{0,2})\\s*[|｜:：]?\\s*([^\\r\\n]*?))?\\s*(?:(?:【|\\*{0,2})(?:好感度|好感)(?:】|\\*{0,2})\\s*[|｜:：]?\\s*([^\\r\\n]*?))?\\s*(?:(?:【|\\*{0,2})(?:阴暗面)(?:】|\\*{0,2})\\s*[|｜:：]?\\s*([^\\r\\n]*?))?\\s*(?:(?:【|\\*{0,2})(?:日记)(?:】|\\*{0,2})\\s*[|｜:：]?\\s*([^\\r\\n]*?))?\\s*(?:(?:【|\\*{0,2})(?:增减|好感变化|好感增减|原因)(?:】|\\*{0,2})\\s*[|｜:：]?\\s*([\\s\\S]*?))?\\s*</status>",
+        "flags": "g",
+        "replacement": "<style>\n  .st{\n    --hair:rgba(255,255,255,.07);\n    --dim:rgba(255,255,255,.32);\n    --tx:#e9e7e4;\n    box-sizing:border-box;\n    width:100%;max-width:320px;\n    padding:0;\n    background:transparent;\n    border:0;\n    border-radius:16px;\n    color:var(--tx);\n    font-family:Inter,-apple-system,BlinkMacSystemFont,\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",sans-serif;\n    -webkit-font-smoothing:antialiased;\n    -webkit-text-size-adjust:100%;text-size-adjust:100%;\n    text-shadow:0 1px 10px rgba(0,0,0,.45);\n    animation:st-in .5s cubic-bezier(.22,.78,.28,1) both;\n  }\n\n  /* ---------- 头部即触发器 ---------- */\n  .st-fold>summary{\n    display:flex;align-items:center;justify-content:center;\n    padding:0 0 14px;\n    border-bottom:1px solid var(--hair);\n    cursor:pointer;list-style:none;user-select:none;\n    transition:opacity .2s ease;\n  }\n  .st-fold>summary::-webkit-details-marker{display:none;}\n  .st-fold>summary:active{opacity:.6;}\n\n  .st-name{\n    font-size:15px;font-weight:300;letter-spacing:2.6px;text-align:center;\n    color:var(--tx);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;\n  }\n  .st-name:empty::after{content:\"状态\";letter-spacing:2.6px;}\n\n  /* ---------- 展开内容 ---------- */\n  .st-body{padding:14px 0 0;animation:st-fade .32s ease both;}\n\n  .st-item{\n    display:flex;align-items:flex-start;gap:12px;\n    padding:11px 0;\n    border-top:1px solid var(--hair);\n  }\n  .st-item:first-child{border-top:0;padding-top:0;}\n  .st-item:has(.st-tx:empty){display:none;}\n\n  .st-lb{\n    flex:0 0 auto;width:48px;padding-top:1px;\n    font-size:8px;letter-spacing:2.2px;line-height:1.9;\n    color:var(--dim);white-space:nowrap;\n  }\n  .st-tx{\n    flex:1;min-width:0;margin:0;\n    font-size:11.5px;line-height:1.75;letter-spacing:.3px;\n    color:rgba(233,231,228,.86);\n    white-space:pre-wrap;overflow-wrap:anywhere;\n  }\n\n  /* ---------- 好感度 ---------- */\n  .st-fav{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:9px;}\n  .st-fav .st-lb{padding-top:0;width:auto;line-height:1;}\n  .st-num{\n    font-size:10px;letter-spacing:1.2px;font-variant-numeric:tabular-nums;\n    color:var(--dim);\n  }\n  .st-track{position:relative;height:1px;background:rgba(255,255,255,.12);}\n  .st-track i{\n    position:absolute;left:0;top:0;height:1px;display:block;\n    background:var(--tx);opacity:.85;\n    transition:width .55s cubic-bezier(.3,.9,.3,1);\n  }\n  /* 增减原因 */\n  .st-reason{\n    display:flex;align-items:flex-start;gap:12px;\n    margin-top:10px;\n  }\n  .st-reason:has(.st-reason-tx:empty){display:none;}\n  .st-reason .st-lb{padding-top:1px;}\n  .st-reason-tx{\n    flex:1;min-width:0;margin:0;\n    font-size:10.5px;line-height:1.75;letter-spacing:.3px;\n    color:rgba(233,231,228,.55);\n    white-space:pre-wrap;overflow-wrap:anywhere;\n  }\n\n  /* ---------- 阴暗面：暗红调 · 横排 ---------- */\n  .st-dark{\n    display:flex;align-items:flex-start;gap:12px;\n    margin:12px 0 0;\n    padding:11px 12px 11px 12px;\n    border-radius:8px;\n    background:\n      radial-gradient(120% 160% at 0% 0%,rgba(140,60,80,.16),transparent 55%),\n      linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,0));\n    box-shadow:inset 1px 0 0 rgba(178,88,110,.55);\n  }\n  .st-dark:has(.st-dark-tx:empty){display:none;}\n  .st-dark .st-dark-lb{\n    flex:0 0 auto;width:48px;padding-top:1px;\n    font-size:8px;letter-spacing:2.2px;line-height:1.9;\n    color:rgba(198,116,134,.85);white-space:nowrap;\n  }\n  .st-dark .st-dark-lb::before{\n    content:\"\";display:inline-block;width:4px;height:4px;margin-right:4px;\n    background:rgba(198,116,134,.85);transform:rotate(45deg) translateY(-1px);\n  }\n  .st-dark-tx{\n    flex:1;min-width:0;margin:0;\n    font-size:11px;line-height:1.8;letter-spacing:.3px;\n    color:rgba(226,206,210,.75);\n    white-space:pre-wrap;overflow-wrap:anywhere;\n  }\n\n  /* ---------- 日记：卡片式 ---------- */\n  .st-diary{\n    display:block;\n    margin:14px 0 2px;\n    padding:14px 14px 13px;\n    border-left:1px solid rgba(255,255,255,.18);\n    border-radius:0 10px 10px 0;\n    background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0));\n  }\n  .st-diary:has(.st-diary-tx:empty){display:none;}\n  .st-diary-h{\n    display:flex;align-items:center;gap:8px;margin-bottom:8px;\n  }\n  .st-diary-lb{\n    font-size:8px;letter-spacing:2.6px;color:rgba(255,255,255,.5);\n  }\n  .st-diary-h::after{\n    content:\"\";flex:1;height:1px;\n    background:linear-gradient(90deg,rgba(255,255,255,.14),rgba(255,255,255,0));\n  }\n  .st-diary-tx{\n    margin:0;\n    font-size:11.5px;line-height:1.9;letter-spacing:.4px;\n    color:rgba(233,231,228,.72);\n    font-style:italic;\n    white-space:pre-wrap;overflow-wrap:anywhere;\n  }\n  .st-diary-tx::before{\n    content:\"“\";margin-right:1px;color:rgba(255,255,255,.35);font-style:normal;\n  }\n  .st-diary-tx::after{\n    content:\"”\";margin-left:1px;color:rgba(255,255,255,.35);font-style:normal;\n  }\n\n  @keyframes st-in{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}\n  @keyframes st-fade{from{opacity:0;transform:translateY(-4px);}to{opacity:1;transform:none;}}\n\n  @media (prefers-reduced-motion:reduce){\n    .st,.st-body{animation:none !important;}\n    .st-track i,.st-fold>summary{transition:none !important;}\n  }\n</style>\n\n<div class=\"st\">\n  <details class=\"st-fold\">\n    <summary>\n      <span class=\"st-name\">$1</span>\n    </summary>\n    <div class=\"st-body\">\n\n      <div class=\"st-item\">\n        <div class=\"st-fav\"><span class=\"st-lb\">好感度</span><span class=\"st-num\">$5</span></div>\n        <div class=\"st-track\"><i style=\"width:$5%\"></i></div>\n        <div class=\"st-reason\">\n          <span class=\"st-lb\">增减</span>\n          <p class=\"st-reason-tx\">$8</p>\n        </div>\n      </div>\n\n      <div class=\"st-item\">\n        <span class=\"st-lb\">衣着</span>\n        <p class=\"st-tx\">$2</p>\n      </div>\n\n      <div class=\"st-item\">\n        <span class=\"st-lb\">动作</span>\n        <p class=\"st-tx\">$3</p>\n      </div>\n\n      <div class=\"st-item\">\n        <span class=\"st-lb\">OS</span>\n        <p class=\"st-tx\">$4</p>\n      </div>\n\n      <div class=\"st-dark\">\n        <span class=\"st-dark-lb\">阴暗面</span>\n        <p class=\"st-dark-tx\">$6</p>\n      </div>\n\n      <div class=\"st-diary\">\n        <div class=\"st-diary-h\"><span class=\"st-diary-lb\">日记</span></div>\n        <p class=\"st-diary-tx\">$7</p>\n      </div>\n\n    </div>\n  </details>\n</div>",
+        "renderHtml": true,
+        "runScript": false,
+        "target": "<status>\n名字|白羽\n衣着|白色衬衫\n动作|靠在窗边\nOS|他好像在看雨\n好感度|72\n阴暗面|想把他留在屋里\n日记|今天也没说出口。\n增减|+3\n</status>",
+        "editorMode": "tool",
+        "characterIds": [],
+        "folder": "",
+        "order": 1796241163865,
+        "createdAt": 1796241163865,
+        "updatedAt": 1796241163865
+      }
+    ]
+  },
+  "refs": [],
+  "assets": []
+}
