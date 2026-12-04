@@ -45,21 +45,6 @@
       "hash": "sha256:a8a6f844c6313d00fdba67154d1573222df1b27edbda6db2200ccfd5676bf227"
     },
     {
-      "id": "咪兔.aiphone",
-      "kind": "theme",
-      "name": "咪兔",
-      "author": "",
-      "desc": "",
-      "tags": [],
-      "facets": [
-        "full"
-      ],
-      "packVersion": "1.0.0",
-      "url": "./packs/%E5%92%AA%E5%85%94.aiphone.json",
-      "size": 9237441,
-      "hash": "sha256:f0a1baac47b84783383f42b6117525e7c8901d8f9ed50e256b853b322d08292c"
-    },
-    {
       "id": "夏予哲.aiphone",
       "kind": "character",
       "name": "夏予哲",
@@ -71,21 +56,6 @@
       "url": "./packs/%E5%A4%8F%E4%BA%88%E5%93%B2.aiphone.json",
       "size": 857,
       "hash": "sha256:61dff4e57d8c60388e80fa7416f3e060b403c42cd1583798599da9e211b48e11"
-    },
-    {
-      "id": "我的主题.aiphone",
-      "kind": "theme",
-      "name": "我的主题",
-      "author": "",
-      "desc": "",
-      "tags": [],
-      "facets": [
-        "full"
-      ],
-      "packVersion": "1.0.0",
-      "url": "./packs/%E6%88%91%E7%9A%84%E4%B8%BB%E9%A2%98.aiphone.json",
-      "size": 280812,
-      "hash": "sha256:1cae935e4d8ce49829048acb71af0bf9b688d876a922c49baefc6cb2335455cb"
     },
     {
       "id": "我的主题2.aiphone",
