@@ -1,0 +1,26 @@
+{
+  "format": "aiphone-pack",
+  "version": 2,
+  "kind": "chat-theme",
+  "meta": {
+    "name": "我的头像框",
+    "author": "",
+    "desc": "",
+    "tags": [],
+    "cover": "",
+    "facets": [
+      "avatar"
+    ],
+    "packVersion": "1.0.0",
+    "minApp": 1,
+    "createdAt": 1796393637423
+  },
+  "payload": {
+    "name": "我的头像框",
+    "author": "",
+    "code": "/* ===== 0. 可调参数 ===== */\n:avatar {\n  \n  --sakura-dot: rgba(255, 183, 197, 0.9);\n  --sakura-dot-soft: rgba(255, 205, 215, 0.6);\n  --sakura-line: rgba(255, 192, 203, 0.55);\n\n  position: relative;\n  border-radius: var(--avatar-radius);\n  overflow: hidden;                 /* 本体裁切图片 */\n  isolation: isolate;               /* 层叠栈内聚 */\n\n  /* 外圈粉光：画在本体上，不会被 overflow 裁掉 */\n  box-shadow:\n    0 0 10px rgba(255, 183, 197, 0.5),\n    0 0 20px rgba(255, 192, 203, 0.25),\n    inset 0 0 4px rgba(255, 255, 255, 0.35);\n\n  transition: box-shadow 0.35s ease;\n}\n\n/* ===== 1. 框内装饰：粉色细边框 + 内高光 ===== */\n:avatar::before {\n  content: \"\";\n  position: absolute;\n  inset: 0;\n  border-radius: inherit;\n  border: 1px solid var(--sakura-line);\n  box-shadow: inset 0 0 6px rgba(255, 255, 255, 0.35);\n  pointer-events: none;\n  z-index: 2;\n  transition: border-color 0.35s ease;\n}\n\n/* ===== 2. 樱花飘落层 ===== */\n:avatar::after {\n  content: \"\";\n  position: absolute;\n  inset: 0;\n  border-radius: inherit;\n  overflow: hidden;\n  pointer-events: none;\n  z-index: 3;\n\n  background-image:\n    radial-gradient(ellipse at center, var(--sakura-dot) 1px, transparent 1.6px),\n    radial-gradient(ellipse at center, var(--sakura-dot-soft) 0.8px, transparent 1.4px);\n  background-size: 14px 14px, 22px 22px;\n  background-position: 0 0, 7px 7px;\n\n  animation: sakura-fall 6s linear infinite;\n  opacity: 0.9;\n}\n\n/* 位移 = tile 尺寸整数倍，首尾对齐才无缝 */\n@keyframes sakura-fall {\n  0%   { background-position: 0 0, 7px 7px; }\n  100% { background-position: 14px 14px, 29px 29px; }\n}\n\n/* ===== 3. 头像图片：只负责裁切 ===== */\n:avatar .avatar-img {\n  position: relative;\n  z-index: 1;\n  display: block;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  border-radius: inherit;\n}\n\n/* ===== 4. 悬停粉光略微增强 ===== */\n:avatar:hover {\n  box-shadow:\n    0 0 12px rgba(255, 183, 197, 0.7),\n    0 0 26px rgba(255, 192, 203, 0.4),\n    inset 0 0 6px rgba(255, 255, 255, 0.5);\n}\n:avatar:hover::before {\n  border-color: rgba(255, 183, 197, 0.9);\n}\n\n/* ===== 5. 系统减少动态时停樱花 ===== */\n@media (prefers-reduced-motion: reduce) {\n  :avatar::after {\n    animation: none;\n    opacity: 0.45;\n  }\n}",
+    "part": "avatar"
+  },
+  "refs": [],
+  "assets": []
+}
