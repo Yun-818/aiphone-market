@@ -35,6 +35,12 @@
       "cover": "covers/我的头像框.jpg",
       "note": "",
       "updatedAt": 1796393645616
+    },
+    "我的图标组": {
+      "uploader": "测试",
+      "cover": "covers/我的图标组.jpg",
+      "note": "",
+      "updatedAt": 1796393822996
     }
   }
 }
