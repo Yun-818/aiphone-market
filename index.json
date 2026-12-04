@@ -10,6 +10,7 @@
       "author": "",
       "desc": "",
       "tags": [],
+      "facets": [],
       "packVersion": "1.0.0",
       "url": "./packs/%E4%B8%96%E7%95%8C%E4%B9%A6_4.aiphone.json",
       "size": 1134,
@@ -22,6 +23,9 @@
       "author": "",
       "desc": "",
       "tags": [],
+      "facets": [
+        "bubble"
+      ],
       "packVersion": "1.0.0",
       "url": "./packs/%E5%83%8F%E7%B4%A0.aiphone.json",
       "size": 11688,
@@ -34,6 +38,7 @@
       "author": "",
       "desc": "",
       "tags": [],
+      "facets": [],
       "packVersion": "1.0.0",
       "url": "./packs/%E5%86%B0%E8%93%9D%E8%89%B2%E6%B8%85%E9%80%8F%E9%9B%BE%E6%84%9F%E7%BE%8E%E5%8C%96.aiphone.json",
       "size": 19780,
@@ -46,6 +51,7 @@
       "author": "",
       "desc": "",
       "tags": [],
+      "facets": [],
       "packVersion": "1.0.0",
       "url": "./packs/%E5%A4%8F%E4%BA%88%E5%93%B2.aiphone.json",
       "size": 857,
@@ -58,6 +64,9 @@
       "author": "",
       "desc": "",
       "tags": [],
+      "facets": [
+        "full"
+      ],
       "packVersion": "1.0.0",
       "url": "./packs/%E6%88%91%E7%9A%84%E4%B8%BB%E9%A2%98.aiphone.json",
       "size": 280812,
@@ -70,10 +79,24 @@
       "author": "",
       "desc": "",
       "tags": [],
+      "facets": [],
       "packVersion": "1.0.0",
       "url": "./packs/%E6%88%91%E7%9A%84%E4%B8%BB%E9%A2%982.aiphone.json",
       "size": 651535,
       "hash": "sha256:8b9a86048b17981d19d7542ac0651028886f6e56efc5ba77d7ddb2dd89024114"
+    },
+    {
+      "id": "我的图标组.aiphone",
+      "kind": "icon-pack",
+      "name": "我的图标组",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [],
+      "packVersion": "1.0.0",
+      "url": "./packs/%E6%88%91%E7%9A%84%E5%9B%BE%E6%A0%87%E7%BB%84.aiphone.json",
+      "size": 605054,
+      "hash": "sha256:3602f17e6f185848fca30bfa7f5ccf715854368615dd8a03cbd135b94f740463"
     },
     {
       "id": "我的头像框.aiphone",
@@ -82,6 +105,9 @@
       "author": "",
       "desc": "",
       "tags": [],
+      "facets": [
+        "avatar"
+      ],
       "packVersion": "1.0.0",
       "url": "./packs/%E6%88%91%E7%9A%84%E5%A4%B4%E5%83%8F%E6%A1%86.aiphone.json",
       "size": 2813,
@@ -94,6 +120,7 @@
       "author": "",
       "desc": "",
       "tags": [],
+      "facets": [],
       "packVersion": "1.0.0",
       "url": "./packs/%E7%8A%B6%E6%80%81_%C2%B7_%E7%8E%B0%E4%BB%A3.aiphone.json",
       "size": 8676,
