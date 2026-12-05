@@ -45,6 +45,19 @@
       "hash": "sha256:a8a6f844c6313d00fdba67154d1573222df1b27edbda6db2200ccfd5676bf227"
     },
     {
+      "id": "周放.aiphone",
+      "kind": "character",
+      "name": "周放",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [],
+      "packVersion": "2.0.0",
+      "url": "./packs/%E5%91%A8%E6%94%BE.aiphone.json",
+      "size": 557882,
+      "hash": "sha256:ba2ee79e29cc1ca0dd6e2dd9c4ed701784b1c180f515602474916b983d61310a"
+    },
+    {
       "id": "夏予哲.aiphone",
       "kind": "character",
       "name": "夏予哲",
