@@ -8,9 +8,9 @@
     "desc": "",
     "tags": [],
     "cover": "",
-    "packVersion": "1.0.0",
+    "packVersion": "2.0.0",
     "minApp": 1,
-    "createdAt": 1795626514225
+    "createdAt": 1796464921083
   },
   "payload": {
     "character": {
@@ -23,7 +23,79 @@
       "voiceConfig": {},
       "isNpc": true,
       "onlineEnabled": true
-    }
+    },
+    "images": {
+      "avatar": "",
+      "offline-avatar": "",
+      "portrait": "",
+      "chat-bg": ""
+    },
+    "offline": {
+      "sections": [
+        {
+          "key": "extra",
+          "entries": [
+            {
+              "id": "le_mx3j4sk07lng3",
+              "title": "头像和 ID",
+              "content": "## 夏予哲头像和id\n头像链接：https://avatar.local/#1794413457422_zxk92m.jpg",
+              "trigger": "keyword",
+              "keys": [
+                "番外",
+                "手机",
+                "小手机",
+                "线上聊天"
+              ],
+              "secondaryKeys": [],
+              "logic": "any",
+              "caseSensitive": false,
+              "position": "top",
+              "section": "",
+              "depth": 0,
+              "role": "system",
+              "order": -100,
+              "enabled": true,
+              "comment": "角色卡自带：头像链接 + id"
+            }
+          ]
+        }
+      ],
+      "openings": [],
+      "profile": {
+        "html": "",
+        "mode": "simple"
+      }
+    },
+    "online": {
+      "entries": [],
+      "entryIds": null
+    },
+    "preset": {
+      "groupId": "",
+      "group": null
+    },
+    "regex": [],
+    "relations": [
+      {
+        "name": "林星游",
+        "type": "friend",
+        "roleA": "星游",
+        "roleB": "学长",
+        "oneSided": null,
+        "intimacy": 56,
+        "note": ""
+      },
+      {
+        "name": "林星游",
+        "type": "friend",
+        "roleA": "星游",
+        "roleB": "学长",
+        "oneSided": null,
+        "intimacy": 56,
+        "note": ""
+      }
+    ],
+    "maxBubbles": null
   },
   "refs": [],
   "assets": []
