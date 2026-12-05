@@ -52,10 +52,10 @@
       "desc": "",
       "tags": [],
       "facets": [],
-      "packVersion": "1.0.0",
+      "packVersion": "2.0.0",
       "url": "./packs/%E5%A4%8F%E4%BA%88%E5%93%B2.aiphone.json",
-      "size": 857,
-      "hash": "sha256:61dff4e57d8c60388e80fa7416f3e060b403c42cd1583798599da9e211b48e11"
+      "size": 2542,
+      "hash": "sha256:fc480865a7884be199f17465998345662f78b3ac47bf3858d818d88111ff7849"
     },
     {
       "id": "我的头像框.aiphone",
