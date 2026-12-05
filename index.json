@@ -125,6 +125,19 @@
       "hash": "sha256:ac8ae4fe078d8bca1a5914ca6f1a5d08cf748abb5a828a4678941623b9b77b7e"
     },
     {
+      "id": "闻九.aiphone",
+      "kind": "character",
+      "name": "闻九",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [],
+      "packVersion": "2.0.0",
+      "url": "./packs/%E9%97%BB%E4%B9%9D.aiphone.json",
+      "size": 296698,
+      "hash": "sha256:0ed572fdd3a313f79690317415c6ea52065d1d5ffa1031daf357157ecf80c5d2"
+    },
+    {
       "id": "黎蔓.aiphone",
       "kind": "character",
       "name": "黎蔓",
