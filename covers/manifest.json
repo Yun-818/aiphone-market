@@ -54,10 +54,12 @@
     },
     "黎蔓": {
       "uploader": "池暝",
-      "cover": "",
-      "images": [],
+      "cover": "covers/黎蔓_1796467628693_0.jpg",
+      "images": [
+        "covers/黎蔓_1796467628693_0.jpg"
+      ],
       "note": "网恋到漂亮美女翻车了",
-      "updatedAt": 1796464713835
+      "updatedAt": 1796467632674
     },
     "褚启明": {
       "uploader": "池暝",
