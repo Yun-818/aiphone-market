@@ -58,32 +58,6 @@
       "hash": "sha256:61dff4e57d8c60388e80fa7416f3e060b403c42cd1583798599da9e211b48e11"
     },
     {
-      "id": "我的主题2.aiphone",
-      "kind": "theme",
-      "name": "我的主题2",
-      "author": "",
-      "desc": "",
-      "tags": [],
-      "facets": [],
-      "packVersion": "1.0.0",
-      "url": "./packs/%E6%88%91%E7%9A%84%E4%B8%BB%E9%A2%982.aiphone.json",
-      "size": 651535,
-      "hash": "sha256:8b9a86048b17981d19d7542ac0651028886f6e56efc5ba77d7ddb2dd89024114"
-    },
-    {
-      "id": "我的图标组.aiphone",
-      "kind": "icon-pack",
-      "name": "我的图标组",
-      "author": "",
-      "desc": "",
-      "tags": [],
-      "facets": [],
-      "packVersion": "1.0.0",
-      "url": "./packs/%E6%88%91%E7%9A%84%E5%9B%BE%E6%A0%87%E7%BB%84.aiphone.json",
-      "size": 605054,
-      "hash": "sha256:8ceca628242ff09c1948af51ec5a8ffc441b41fc66fbc876f0078e9798bf3ce3"
-    },
-    {
       "id": "我的头像框.aiphone",
       "kind": "chat-theme",
       "name": "我的头像框",
@@ -123,6 +97,19 @@
       "url": "./packs/%E7%8A%B6%E6%80%81_%C2%B7_%E7%8E%B0%E4%BB%A3.aiphone.json",
       "size": 8676,
       "hash": "sha256:0fddf77e5e0619fcc69bb3e9ba51143ce16019a85f76547b4e79bc02699673f0"
+    },
+    {
+      "id": "黎蔓.aiphone",
+      "kind": "character",
+      "name": "黎蔓",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [],
+      "packVersion": "2.0.0",
+      "url": "./packs/%E9%BB%8E%E8%94%93.aiphone.json",
+      "size": 434163,
+      "hash": "sha256:917eff26fbdc7f9e4fac548208bc607bd04bf67cde8f057610e574a132c09850"
     }
   ]
 }
