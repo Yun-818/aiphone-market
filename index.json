@@ -86,19 +86,6 @@
       "hash": "sha256:c4272a882335017a0bbe1b5ca23f0427a91f47769be5da07d2bfb3488eb0de85"
     },
     {
-      "id": "测试代码.aiphone",
-      "kind": "widget",
-      "name": "测试代码",
-      "author": "",
-      "desc": "",
-      "tags": [],
-      "facets": [],
-      "packVersion": "1.0.0",
-      "url": "./packs/%E6%B5%8B%E8%AF%95%E4%BB%A3%E7%A0%81.aiphone.json",
-      "size": 1551,
-      "hash": "sha256:337a1bc279bd7c49848305b9e5a349c85fdc50849aa9e94bbb20661d88b794c4"
-    },
-    {
       "id": "状态_·_现代.aiphone",
       "kind": "regex",
       "name": "状态 · 现代",
@@ -121,8 +108,8 @@
       "facets": [],
       "packVersion": "2.0.0",
       "url": "./packs/%E8%A4%9A%E5%90%AF%E6%98%8E.aiphone.json",
-      "size": 515714,
-      "hash": "sha256:5aa8f2df1b0baab16f22b569095470d959c0222eb40e17e7b49092ffabc5febe"
+      "size": 516578,
+      "hash": "sha256:1cb7ad76461fc3a19d170f212eaa0d3720f59f0b002215dc8fe594f0bb8eff7a"
     },
     {
       "id": "闻九.aiphone",
