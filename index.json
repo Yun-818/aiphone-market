@@ -110,19 +110,6 @@
       "url": "./packs/%E9%97%BB%E4%B9%9D.aiphone.json",
       "size": 296698,
       "hash": "sha256:0ed572fdd3a313f79690317415c6ea52065d1d5ffa1031daf357157ecf80c5d2"
-    },
-    {
-      "id": "黎蔓.aiphone",
-      "kind": "character",
-      "name": "黎蔓",
-      "author": "",
-      "desc": "",
-      "tags": [],
-      "facets": [],
-      "packVersion": "2.0.0",
-      "url": "./packs/%E9%BB%8E%E8%94%93.aiphone.json",
-      "size": 434163,
-      "hash": "sha256:d08ba3693e5d2279d3108478e80afc12a14738044ac353f48c46054581de4718"
     }
   ]
 }
