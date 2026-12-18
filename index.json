@@ -86,19 +86,6 @@
       "hash": "sha256:0fddf77e5e0619fcc69bb3e9ba51143ce16019a85f76547b4e79bc02699673f0"
     },
     {
-      "id": "褚启明.aiphone",
-      "kind": "character",
-      "name": "褚启明",
-      "author": "",
-      "desc": "",
-      "tags": [],
-      "facets": [],
-      "packVersion": "2.0.0",
-      "url": "./packs/%E8%A4%9A%E5%90%AF%E6%98%8E.aiphone.json",
-      "size": 516578,
-      "hash": "sha256:1cb7ad76461fc3a19d170f212eaa0d3720f59f0b002215dc8fe594f0bb8eff7a"
-    },
-    {
       "id": "闻九.aiphone",
       "kind": "character",
       "name": "闻九",
