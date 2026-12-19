@@ -84,19 +84,6 @@
       "url": "./packs/%E7%8A%B6%E6%80%81_%C2%B7_%E7%8E%B0%E4%BB%A3.aiphone.json",
       "size": 8676,
       "hash": "sha256:0fddf77e5e0619fcc69bb3e9ba51143ce16019a85f76547b4e79bc02699673f0"
-    },
-    {
-      "id": "闻九.aiphone",
-      "kind": "character",
-      "name": "闻九",
-      "author": "",
-      "desc": "",
-      "tags": [],
-      "facets": [],
-      "packVersion": "2.0.0",
-      "url": "./packs/%E9%97%BB%E4%B9%9D.aiphone.json",
-      "size": 296698,
-      "hash": "sha256:0ed572fdd3a313f79690317415c6ea52065d1d5ffa1031daf357157ecf80c5d2"
     }
   ]
 }
