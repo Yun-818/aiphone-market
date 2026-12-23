@@ -73,6 +73,21 @@
       "hash": "sha256:c4272a882335017a0bbe1b5ca23f0427a91f47769be5da07d2bfb3488eb0de85"
     },
     {
+      "id": "炫彩发光.aiphone",
+      "kind": "chat-theme",
+      "name": "炫彩发光",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [
+        "avatar"
+      ],
+      "packVersion": "1.0.0",
+      "url": "./packs/%E7%82%AB%E5%BD%A9%E5%8F%91%E5%85%89.aiphone.json",
+      "size": 1418,
+      "hash": "sha256:52c87a0f29736dc77842cb7c5b66ebb3176c270106b2d3db0b38647857bb77c7"
+    },
+    {
       "id": "状态_·_现代.aiphone",
       "kind": "regex",
       "name": "状态 · 现代",
