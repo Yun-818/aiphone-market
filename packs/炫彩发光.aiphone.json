@@ -1,0 +1,26 @@
+{
+  "format": "aiphone-pack",
+  "version": 2,
+  "kind": "chat-theme",
+  "meta": {
+    "name": "炫彩发光",
+    "author": "",
+    "desc": "",
+    "tags": [],
+    "cover": "",
+    "facets": [
+      "avatar"
+    ],
+    "packVersion": "1.0.0",
+    "minApp": 1,
+    "createdAt": 1798035780901
+  },
+  "payload": {
+    "name": "炫彩发光",
+    "author": "",
+    "code": "@keyframes aurora-breathe {\n  0%, 100% { opacity: .6; filter: blur(2px) hue-rotate(0deg); }\n  50%      { opacity: 1;  filter: blur(3px) hue-rotate(45deg); }\n}\n@keyframes twinkle {\n  0%, 100% { opacity: .25; transform: scale(.8); }\n  50%      { opacity: 1;   transform: scale(1.15); }\n}\n\n:avatar {\n  --ct-av-adapt: on;\n  --u: var(--ct-av-u, 1px);\n  overflow: visible;              /* 极光外扩 3u，必须放开裁切 */\n  border-radius: calc(14 * var(--u));\n}\n\n:avatar .avatar-img {\n  position: relative;\n  z-index: 2;                     /* 照片压住极光，只露外圈 */\n  border-radius: inherit;\n}\n\n/* 底层极光 */\n:avatar::before {\n  content: \"\";\n  position: absolute;\n  inset: calc(-3 * var(--u));\n  border-radius: calc(var(--ct-av-radius, 14px) + 3 * var(--u));\n  background: conic-gradient(from 210deg, #5eead4, #818cf8, #f472b6, #5eead4);\n  animation: aurora-breathe 3.4s ease-in-out infinite;\n  z-index: 1;\n  pointer-events: none;\n}\n",
+    "part": "avatar"
+  },
+  "refs": [],
+  "assets": []
+}
