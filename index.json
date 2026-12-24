@@ -101,19 +101,6 @@
       "hash": "sha256:52c87a0f29736dc77842cb7c5b66ebb3176c270106b2d3db0b38647857bb77c7"
     },
     {
-      "id": "状态_·_现代.aiphone",
-      "kind": "regex",
-      "name": "状态 · 现代",
-      "author": "",
-      "desc": "",
-      "tags": [],
-      "facets": [],
-      "packVersion": "1.0.0",
-      "url": "./packs/%E7%8A%B6%E6%80%81_%C2%B7_%E7%8E%B0%E4%BB%A3.aiphone.json",
-      "size": 8676,
-      "hash": "sha256:0fddf77e5e0619fcc69bb3e9ba51143ce16019a85f76547b4e79bc02699673f0"
-    },
-    {
       "id": "透明ins时间栏.aiphone",
       "kind": "regex",
       "name": "透明ins时间栏",
