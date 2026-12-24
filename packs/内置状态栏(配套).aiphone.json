@@ -1,0 +1,43 @@
+{
+  "format": "aiphone-pack",
+  "version": 2,
+  "kind": "lorebook",
+  "meta": {
+    "name": "内置状态栏(配套)",
+    "author": "",
+    "desc": "",
+    "tags": [],
+    "cover": "",
+    "facets": [],
+    "packVersion": "1.0.0",
+    "minApp": 1,
+    "createdAt": 1798138874623
+  },
+  "payload": {
+    "book": {
+      "name": "内置状态栏(配套)",
+      "desc": "",
+      "enabled": true,
+      "characterIds": []
+    },
+    "entries": [
+      {
+        "title": "透明ins状态栏",
+        "content": "## 每次正文开头输出\n>以下结构必须包含两个半角竖线 | 作为分隔符，且依次为：第1段是时间（可含日期与时刻），第2段是简短地点名，第3段是一句口语化吐槽。三个字段都只写纯文本，不嵌套任何标签，字段内部不得出现竖线 | 或尖括号；每次只输出一个 TIMEBAR；吐槽控制在40字以内，语气像社交平台随手记。\n\n<TIMEBAR>填充时间|填充地点|填充吐槽</TIMEBAR>\n",
+        "trigger": "constant",
+        "keys": [],
+        "secondaryKeys": [],
+        "logic": "any",
+        "caseSensitive": false,
+        "position": "output",
+        "depth": 0,
+        "role": "system",
+        "order": 10,
+        "enabled": true,
+        "comment": ""
+      }
+    ]
+  },
+  "refs": [],
+  "assets": []
+}
