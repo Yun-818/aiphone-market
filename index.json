@@ -71,6 +71,19 @@
       "hash": "sha256:fc480865a7884be199f17465998345662f78b3ac47bf3858d818d88111ff7849"
     },
     {
+      "id": "宿云徽.aiphone",
+      "kind": "character",
+      "name": "宿云徽",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [],
+      "packVersion": "2.0.0",
+      "url": "./packs/%E5%AE%BF%E4%BA%91%E5%BE%BD.aiphone.json",
+      "size": 587061,
+      "hash": "sha256:f305054ff46aa26e6d7d6e2965f3e2efc49e0795a9108164a31186e1bc7e680b"
+    },
+    {
       "id": "我的头像框.aiphone",
       "kind": "chat-theme",
       "name": "我的头像框",
