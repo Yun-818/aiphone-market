@@ -51,7 +51,9 @@
       "author": "",
       "desc": "",
       "tags": [],
-      "facets": [],
+      "facets": [
+        "chat"
+      ],
       "packVersion": "1.0.0",
       "url": "./packs/%E5%86%B0%E8%93%9D%E8%89%B2%E6%B8%85%E9%80%8F%E9%9B%BE%E6%84%9F%E7%BE%8E%E5%8C%96.aiphone.json",
       "size": 19780,
