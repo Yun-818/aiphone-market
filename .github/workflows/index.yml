@@ -25,12 +25,24 @@ jobs:
 
       - name: Commit if changed
         run: |
-          if git diff --quiet -- index.json; then
-            echo "index.json 无变化"
-            exit 0
-          fi
           git config user.name  "market-bot"
           git config user.email "market-bot@users.noreply.github.com"
-          git add index.json
-          git commit -m "chore: rebuild index.json"
-          git push
+          # 重建期间手机端可能又提交了（清预览图 / 连续下架），push 会被顶掉。
+          # 被顶掉就同步到最新提交、重新扫 packs/ 再推，最多试 5 次。
+          for attempt in 1 2 3 4 5; do
+            if git diff --quiet -- index.json; then
+              echo "index.json 无变化"
+              exit 0
+            fi
+            git add index.json
+            git commit -m "chore: rebuild index.json"
+            if git push; then
+              exit 0
+            fi
+            git fetch origin "${GITHUB_REF_NAME}"
+            git reset --hard FETCH_HEAD
+            node scripts/build-index.mjs
+            sleep 2
+          done
+          echo "index.json 连续 5 次没推上去，请手动重跑 rebuild-market-index"
+          exit 1
