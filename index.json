@@ -101,19 +101,6 @@
       "url": "./packs/%E7%82%AB%E5%BD%A9%E5%8F%91%E5%85%89.aiphone.json",
       "size": 1418,
       "hash": "sha256:52c87a0f29736dc77842cb7c5b66ebb3176c270106b2d3db0b38647857bb77c7"
-    },
-    {
-      "id": "透明ins时间栏.aiphone",
-      "kind": "regex",
-      "name": "透明ins时间栏",
-      "author": "",
-      "desc": "",
-      "tags": [],
-      "facets": [],
-      "packVersion": "1.0.0",
-      "url": "./packs/%E9%80%8F%E6%98%8Eins%E6%97%B6%E9%97%B4%E6%A0%8F.aiphone.json",
-      "size": 3342,
-      "hash": "sha256:cbbede44a54b879bffa942a1b53df7d3946a4f711c2525b594f4a8c33de20214"
     }
   ]
 }
