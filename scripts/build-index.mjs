@@ -15,10 +15,22 @@ const KINDS = new Set([
   'character', 'lorebook', 'preset', 'regex'
 ]);
 
-const FACETS = new Set(['full', 'bubble', 'avatar', 'shell', 'list']);
+const FACETS = new Set(['full', 'bubble', 'avatar', 'shell', 'list', 'chat', 'characters', 'persona']);
+const STORY_PAGES = new Set(['chat', 'list', 'characters', 'persona']);
+const STORY_TAG_PREFIX = 'story-page:';
 
-/** 老包没写 meta.facets：线上美化从 payload.part 推，其它留空 */
+/** 老包没写 meta.facets：线上美化从 payload.part 推，线下美化从 payload.page 推 */
 function facetsOf(pack, meta) {
+  if (pack.kind === 'story-theme') {
+    const page = String((pack.payload && pack.payload.page) || '');
+    if (STORY_PAGES.has(page)) return [page];
+    const marked = Array.isArray(meta.facets) ? meta.facets.find((item) => STORY_PAGES.has(item)) : '';
+    if (marked) return [marked];
+    const prefix = Array.isArray(meta.tags) ? meta.tags.find((tag) => String(tag || '').startsWith(STORY_TAG_PREFIX)) : '';
+    const fallback = prefix ? String(prefix).slice(STORY_TAG_PREFIX.length) : '';
+    // 这个改动之前导出的线下包没有 page，当时只可能是剧情界面用的
+    return [STORY_PAGES.has(fallback) ? fallback : 'chat'];
+  }
   const raw = Array.isArray(meta.facets) ? meta.facets : null;
   if (raw) return raw.filter((item) => FACETS.has(item));
   if (pack.kind !== 'chat-theme') return [];
@@ -73,7 +85,7 @@ async function main() {
       name: meta.name,
       author: meta.author || '',
       desc: meta.desc || '',
-      tags: Array.isArray(meta.tags) ? meta.tags : [],
+      tags: (Array.isArray(meta.tags) ? meta.tags : []).filter((tag) => !String(tag || '').startsWith(STORY_TAG_PREFIX)),
       facets: facetsOf(pack, meta),
       packVersion: meta.packVersion || '1.0.0',
       url: './' + PACK_DIR + '/' + encodeURI(name),
