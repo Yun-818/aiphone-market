@@ -32,19 +32,6 @@
       "hash": "sha256:573fbecaed9bc027deae9e0f8fdfdc98ca4618243d4b415b644ad6d85c78a7f6"
     },
     {
-      "id": "内置状态栏(配套).aiphone",
-      "kind": "lorebook",
-      "name": "内置状态栏(配套)",
-      "author": "",
-      "desc": "",
-      "tags": [],
-      "facets": [],
-      "packVersion": "1.0.0",
-      "url": "./packs/%E5%86%85%E7%BD%AE%E7%8A%B6%E6%80%81%E6%A0%8F(%E9%85%8D%E5%A5%97).aiphone.json",
-      "size": 1322,
-      "hash": "sha256:c8e9c457e4ef4e670b05232c261f97deb308ba3bb9ddd96739ad22ddf3b20bb7"
-    },
-    {
       "id": "冰蓝色清透雾感美化.aiphone",
       "kind": "story-theme",
       "name": "冰蓝色清透雾感美化",
