@@ -4,6 +4,21 @@
   "name": "公共集市",
   "items": [
     {
+      "id": "三版头像框.aiphone",
+      "kind": "chat-theme",
+      "name": "三版头像框",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [
+        "avatar"
+      ],
+      "packVersion": "1.0.0",
+      "url": "./packs/%E4%B8%89%E7%89%88%E5%A4%B4%E5%83%8F%E6%A1%86.aiphone.json",
+      "size": 9096,
+      "hash": "sha256:1d5616ee44867d8adbc8da99208fe4075d7e0d4747b8a6a0b62c3fa91c08a594"
+    },
+    {
       "id": "世界书_4.aiphone",
       "kind": "lorebook",
       "name": "世界书 4",
