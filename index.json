@@ -75,6 +75,21 @@
       "hash": "sha256:c4272a882335017a0bbe1b5ca23f0427a91f47769be5da07d2bfb3488eb0de85"
     },
     {
+      "id": "我的气泡.aiphone",
+      "kind": "chat-theme",
+      "name": "我的气泡",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [
+        "bubble"
+      ],
+      "packVersion": "1.0.0",
+      "url": "./packs/%E6%88%91%E7%9A%84%E6%B0%94%E6%B3%A1.aiphone.json",
+      "size": 16513,
+      "hash": "sha256:08760f52f7fccb34cb657ec7e1bbfeb4dcdc358238ed18a694146799551a3a48"
+    },
+    {
       "id": "炫彩发光.aiphone",
       "kind": "chat-theme",
       "name": "炫彩发光",
