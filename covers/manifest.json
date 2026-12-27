@@ -64,6 +64,17 @@
       ],
       "note": "测试",
       "updatedAt": 1798035785314
+    },
+    "我的气泡": {
+      "uploader": "姜姜",
+      "name": "月雾珍珠×樱花秘境",
+      "rights": "original",
+      "cover": "covers/我的气泡_1798411203128_0.jpg",
+      "images": [
+        "covers/我的气泡_1798411203128_0.jpg"
+      ],
+      "note": "比较极繁一点的气泡",
+      "updatedAt": 1798411207290
     }
   }
 }
