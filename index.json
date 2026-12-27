@@ -17,6 +17,21 @@
       "hash": "sha256:f37e02916dd8c75b9990c7f9bf07f1a4749e69763cc6532c0be34417821272e8"
     },
     {
+      "id": "二版头像框.aiphone",
+      "kind": "chat-theme",
+      "name": "二版头像框",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [
+        "avatar"
+      ],
+      "packVersion": "1.0.0",
+      "url": "./packs/%E4%BA%8C%E7%89%88%E5%A4%B4%E5%83%8F%E6%A1%86.aiphone.json",
+      "size": 8001,
+      "hash": "sha256:41f2a9e8ec86d126a4db964f945aea28d4587f15c5c7f5503d9a38ccb10b7fe0"
+    },
+    {
       "id": "像素.aiphone",
       "kind": "chat-theme",
       "name": "像素",
