@@ -148,6 +148,19 @@
       "url": "./packs/%E7%82%AB%E5%BD%A9%E5%8F%91%E5%85%89.aiphone.json",
       "size": 1418,
       "hash": "sha256:52c87a0f29736dc77842cb7c5b66ebb3176c270106b2d3db0b38647857bb77c7"
+    },
+    {
+      "id": "组件_37.aiphone",
+      "kind": "widget",
+      "name": "组件 37",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [],
+      "packVersion": "1.0.0",
+      "url": "./packs/%E7%BB%84%E4%BB%B6_37.aiphone.json",
+      "size": 19805,
+      "hash": "sha256:b007444dfe26af88f9b97d062d208fea52820cf825c11714fffbe5d711952a83"
     }
   ]
 }
