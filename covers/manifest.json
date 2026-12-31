@@ -17,15 +17,17 @@
       "updatedAt": 1796464924960
     },
     "我的主题": {
-      "uploader": "宿久",
-      "name": "少女江湖梦",
+      "uploader": "付玧纾",
+      "name": "我的主题",
       "rights": "original",
-      "cover": "covers/我的主题_1798561017330_0.jpg",
+      "cover": "covers/我的主题_1798730263680_0.jpg",
       "images": [
-        "covers/我的主题_1798561017330_0.jpg"
+        "covers/我的主题_1798730263680_0.jpg",
+        "covers/我的主题_1798730267705_1.jpg",
+        "covers/我的主题_1798730271310_2.jpg"
       ],
-      "note": "古风江湖感桌面，素材来自xhs",
-      "updatedAt": 1798561021562
+      "note": "",
+      "updatedAt": 1798730274947
     },
     "我的头像框": {
       "uploader": "池暝",
