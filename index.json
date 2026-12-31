@@ -47,6 +47,21 @@
       "hash": "sha256:41f2a9e8ec86d126a4db964f945aea28d4587f15c5c7f5503d9a38ccb10b7fe0"
     },
     {
+      "id": "仿qq.aiphone",
+      "kind": "chat-theme",
+      "name": "仿qq",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [
+        "shell"
+      ],
+      "packVersion": "1.0.0",
+      "url": "./packs/%E4%BB%BFqq.aiphone.json",
+      "size": 14767,
+      "hash": "sha256:37ecef6b2e711f1299e75c6a2804f223aa677e9e18bbf6b1e668b69c674fc21e"
+    },
+    {
       "id": "像素.aiphone",
       "kind": "chat-theme",
       "name": "像素",
