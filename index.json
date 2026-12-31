@@ -176,6 +176,21 @@
       "url": "./packs/%E7%BB%84%E4%BB%B6_37.aiphone.json",
       "size": 19805,
       "hash": "sha256:b007444dfe26af88f9b97d062d208fea52820cf825c11714fffbe5d711952a83"
+    },
+    {
+      "id": "跨年酒红色主题.aiphone",
+      "kind": "theme",
+      "name": "跨年酒红色主题",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [
+        "full"
+      ],
+      "packVersion": "1.0.0",
+      "url": "./packs/%E8%B7%A8%E5%B9%B4%E9%85%92%E7%BA%A2%E8%89%B2%E4%B8%BB%E9%A2%98.aiphone.json",
+      "size": 15818642,
+      "hash": "sha256:f9f17530ede8ba549de590a02545e8cb46b5ae63791c40a095365cae13f2c1a6"
     }
   ]
 }
