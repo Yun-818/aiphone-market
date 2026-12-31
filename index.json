@@ -165,6 +165,21 @@
       "hash": "sha256:08760f52f7fccb34cb657ec7e1bbfeb4dcdc358238ed18a694146799551a3a48"
     },
     {
+      "id": "灰蒙磨砂.aiphone",
+      "kind": "story-theme",
+      "name": "灰蒙磨砂",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [
+        "chat"
+      ],
+      "packVersion": "1.0.0",
+      "url": "./packs/%E7%81%B0%E8%92%99%E7%A3%A8%E7%A0%82.aiphone.json",
+      "size": 24861,
+      "hash": "sha256:3f3417c5a47037d48fca2616f6821c9e6052267d13fb11cfef47e1677e89599a"
+    },
+    {
       "id": "炫彩发光.aiphone",
       "kind": "chat-theme",
       "name": "炫彩发光",
