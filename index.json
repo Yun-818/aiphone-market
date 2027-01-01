@@ -210,6 +210,19 @@
       "hash": "sha256:52c87a0f29736dc77842cb7c5b66ebb3176c270106b2d3db0b38647857bb77c7"
     },
     {
+      "id": "祁肆.aiphone",
+      "kind": "character",
+      "name": "祁肆",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [],
+      "packVersion": "2.0.0",
+      "url": "./packs/%E7%A5%81%E8%82%86.aiphone.json",
+      "size": 533116,
+      "hash": "sha256:16135465332d3aa6b484a986c05bf35e4583960e1e39eedc66ef7f92e8ec5a9a"
+    },
+    {
       "id": "组件_37.aiphone",
       "kind": "widget",
       "name": "组件 37",
