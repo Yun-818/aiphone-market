@@ -159,6 +159,17 @@
       ],
       "note": "冬天UI桌面",
       "updatedAt": 1798774192708
+    },
+    "圣诞主题": {
+      "uploader": "姜姜",
+      "name": "圣诞主题",
+      "rights": "original",
+      "cover": "covers/圣诞主题_1798775642596_0.jpg",
+      "images": [
+        "covers/圣诞主题_1798775642596_0.jpg"
+      ],
+      "note": "",
+      "updatedAt": 1798775645974
     }
   }
 }
