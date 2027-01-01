@@ -208,19 +208,6 @@
       "hash": "sha256:16135465332d3aa6b484a986c05bf35e4583960e1e39eedc66ef7f92e8ec5a9a"
     },
     {
-      "id": "组件_37.aiphone",
-      "kind": "widget",
-      "name": "组件 37",
-      "author": "",
-      "desc": "",
-      "tags": [],
-      "facets": [],
-      "packVersion": "1.0.0",
-      "url": "./packs/%E7%BB%84%E4%BB%B6_37.aiphone.json",
-      "size": 19805,
-      "hash": "sha256:b007444dfe26af88f9b97d062d208fea52820cf825c11714fffbe5d711952a83"
-    },
-    {
       "id": "跨年新主题2.aiphone",
       "kind": "theme",
       "name": "跨年新主题2",
