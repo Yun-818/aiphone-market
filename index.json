@@ -92,6 +92,21 @@
       "hash": "sha256:573fbecaed9bc027deae9e0f8fdfdc98ca4618243d4b415b644ad6d85c78a7f6"
     },
     {
+      "id": "冬天主题.aiphone",
+      "kind": "theme",
+      "name": "冬天主题",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [
+        "full"
+      ],
+      "packVersion": "1.0.0",
+      "url": "./packs/%E5%86%AC%E5%A4%A9%E4%B8%BB%E9%A2%98.aiphone.json",
+      "size": 9409898,
+      "hash": "sha256:893b369bb970dc9aaa69bea1218311e28cca61a8d1327cfb0e3a161925f75272"
+    },
+    {
       "id": "冰蓝色清透雾感美化.aiphone",
       "kind": "story-theme",
       "name": "冰蓝色清透雾感美化",
