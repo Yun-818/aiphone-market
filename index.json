@@ -135,21 +135,6 @@
       "hash": "sha256:fc480865a7884be199f17465998345662f78b3ac47bf3858d818d88111ff7849"
     },
     {
-      "id": "我的主题.aiphone",
-      "kind": "theme",
-      "name": "我的主题",
-      "author": "",
-      "desc": "",
-      "tags": [],
-      "facets": [
-        "full"
-      ],
-      "packVersion": "1.0.0",
-      "url": "./packs/%E6%88%91%E7%9A%84%E4%B8%BB%E9%A2%98.aiphone.json",
-      "size": 16470786,
-      "hash": "sha256:6a5d5c8be1c612b56f7697095cf67bbdb4ede4623221e2b3f75742665e1723dd"
-    },
-    {
       "id": "我的头像框.aiphone",
       "kind": "chat-theme",
       "name": "我的头像框",
