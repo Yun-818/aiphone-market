@@ -236,6 +236,19 @@
       "url": "./packs/%E8%B7%A8%E5%B9%B4%E9%85%92%E7%BA%A2%E8%89%B2%E4%B8%BB%E9%A2%98.aiphone.json",
       "size": 15818642,
       "hash": "sha256:f9f17530ede8ba549de590a02545e8cb46b5ae63791c40a095365cae13f2c1a6"
+    },
+    {
+      "id": "预设组_3.aiphone",
+      "kind": "preset",
+      "name": "预设组 3",
+      "author": "",
+      "desc": "",
+      "tags": [],
+      "facets": [],
+      "packVersion": "1.0.0",
+      "url": "./packs/%E9%A2%84%E8%AE%BE%E7%BB%84_3.aiphone.json",
+      "size": 16859,
+      "hash": "sha256:b932bfcc5935177ff388a2cc04461a7c742605787d6e1ce06c3f7eb7d05a75a1"
     }
   ]
 }
