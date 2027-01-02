@@ -165,21 +165,6 @@
       "hash": "sha256:08760f52f7fccb34cb657ec7e1bbfeb4dcdc358238ed18a694146799551a3a48"
     },
     {
-      "id": "我的线下美化.aiphone",
-      "kind": "story-theme",
-      "name": "我的线下美化",
-      "author": "",
-      "desc": "",
-      "tags": [],
-      "facets": [
-        "chat"
-      ],
-      "packVersion": "1.0.0",
-      "url": "./packs/%E6%88%91%E7%9A%84%E7%BA%BF%E4%B8%8B%E7%BE%8E%E5%8C%96.aiphone.json",
-      "size": 28692,
-      "hash": "sha256:988152d41d5e278253796aed80aef6d913e22e649d1be12e86a87d32ccc61860"
-    },
-    {
       "id": "灰蒙磨砂.aiphone",
       "kind": "story-theme",
       "name": "灰蒙磨砂",
